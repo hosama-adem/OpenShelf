@@ -56,11 +56,11 @@ jq filters and reshapes JSON from the command line. A typical use is picking one
 
 ### Best For
 
-Developers who handle JSON in the shell and want a single tool for filtering it.
+People who receive JSON from an API or command and need to pick out fields, filter records, or reshape the result without opening a separate editor. For example, `jq '.name' response.json` prints the `name` value from each matching object.
 
 ### Last Verified
 
-2026-12-07
+2026-12-08
 
 ## fzf
 
