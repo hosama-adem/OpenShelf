@@ -9,14 +9,14 @@ Entries follow the [resource template](../../templates/resource-template.md). Na
 - Official Website: https://www.docker.com/
 - Category: DevOps and Infrastructure
 - Type: Desktop application
-- Pricing: Freemium
+- Pricing: Freemium (eligible users free; paid subscriptions for other commercial use)
 - License: Apache-2.0 for Docker Engine; Docker Desktop is proprietary under the Docker Subscription Service Agreement
 - Platforms: Windows, macOS, Linux
 - Documentation: https://docs.docker.com/get-started/
 
 ### Description
 
-Docker packages software and its dependencies as images and runs them in containers. Docker Engine, the open-source runtime, is Apache-2.0. Docker Desktop, the application most people install on Windows and macOS, is a different license. Desktop is free in some cases, including personal use, education, non-commercial open source, and smaller businesses, and it requires a paid subscription in others. Permission to use Desktop at no charge does not make Desktop open source.
+Docker packages software and its dependencies as images and runs them in containers. Docker Engine is open-source under Apache-2.0; Docker Desktop is a separate proprietary application governed by the Docker Subscription Service Agreement. Docker Desktop is free for personal use, education, non-commercial open-source projects, and qualifying small businesses with both fewer than 250 employees and less than US$10 million in annual revenue. Government entities and larger commercial organizations need a paid subscription. Check the [license agreement](https://docs.docker.com/subscription-billing/desktop-license/) for current eligibility; a free Desktop tier does not make Desktop open source.
 
 ### Key Features
 
@@ -31,7 +31,7 @@ Developers who need a local container workflow and will check whether their orga
 
 ### Last Verified
 
-2026-12-03
+2026-12-08
 
 ## Podman
 
