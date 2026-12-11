@@ -236,6 +236,34 @@ Developers who need a temporary public address for a service running on their ow
 
 2026-12-03
 
+## bat
+
+- Official Website: https://github.com/sharkdp/bat
+- Category: Developer Utilities
+- Type: Command-line tool
+- Pricing: Free
+- License: Apache-2.0
+- Platforms: Windows, macOS, Linux
+- Documentation: https://github.com/sharkdp/bat#readme
+
+### Description
+
+bat is a cat(1) clone with wings: syntax highlighting and Git integration. It is intended as a direct replacement for cat, displaying file contents with beautiful syntax highlighting and seamless Git diff awareness.
+
+### Key Features
+
+- Syntax highlighting for dozens of programming languages
+- Git integration with diff-like coloring and hunk headers
+- Automatic paging through pipe support and theme support
+
+### Best For
+
+Developers who want colorful file display and Git-aware output without leaving the terminal.
+
+### Last Verified
+
+2026-12-11
+
 ## Delta
 
 - Official Website: https://github.com/dandavison/delta
