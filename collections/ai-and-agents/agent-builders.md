@@ -16,7 +16,7 @@ Entries follow the [resource template](../../templates/resource-template.md). Na
 
 ### Description
 
-LangChain is a Python and JavaScript library for building apps that use a language model. Instead of writing every call to the model yourself, you combine ready-made pieces: send your text and instructions to the model, let the model use tools such as a search, and keep track of what happened in earlier steps. The open-source libraries are MIT-licensed. Hosted products such as LangSmith have separate pricing and terms.
+LangChain is an open-source library for building apps that use large language models (LLMs). It gives you reusable building blocks, such as connecting to different AI models, letting a model call tools, and keeping track of earlier steps, so you don't have to write every model call and step from scratch. It works with both Python and JavaScript, and the open-source libraries are MIT-licensed. Optional hosted products such as LangSmith have their own pricing and terms.
 
 ### Key Features
 
