@@ -206,3 +206,32 @@ Teams that want CI on infrastructure they control and can spend time operating t
 ### Last Verified
 
 2026-12-03
+
+## lazydocker
+
+- Official Website: https://github.com/jesseduffield/lazydocker
+- Category: DevOps and Infrastructure
+- Type: Terminal application
+- Pricing: Free
+- License: MIT
+- Platforms: Linux, macOS, Windows
+- Documentation: https://github.com/jesseduffield/lazydocker#readme
+
+### Description
+
+lazydocker is a terminal interface for managing Docker containers and Docker Compose services. Instead of typing a separate command to list containers, read logs, or restart a service, you see them all on one screen and act with a keypress. It does not replace Docker. It needs Docker installed and gives you a faster way to control it. The project is MIT-licensed.
+
+### Key Features
+
+- One screen showing the state of your containers and services
+- Live logs and resource graphs for each container
+- Restart, remove, rebuild, or attach to a container with a keypress
+- Prune unused containers, images, and volumes to free disk space
+
+### Best For
+
+Developers who run several containers locally and are tired of switching between many `docker` commands to see what is running and why a service stopped.
+
+### Last Verified
+
+2026-12-11
