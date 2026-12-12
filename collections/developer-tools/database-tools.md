@@ -206,3 +206,32 @@ Developers using MongoDB who want a graphical view of documents instead of only 
 ### Last Verified
 
 2026-12-03
+
+## pgcli
+
+- Official Website: https://www.pgcli.com/
+- Category: Database Management Tools
+- Type: Command-line tool
+- Pricing: Free
+- License: BSD-3-Clause
+- Platforms: macOS, Linux
+- Documentation: https://www.pgcli.com/docs
+
+### Description
+
+pgcli opens an interactive PostgreSQL session in a terminal. As you type a query, it suggests SQL keywords, table names, and columns based on what you have entered. It also highlights SQL syntax and lets you save frequently used queries under a name.
+
+### Key Features
+
+- Context-sensitive SQL completion
+- Syntax highlighting with configurable themes
+- Query history and search
+- Named queries for statements you run often
+
+### Best For
+
+People who already work in a terminal and want to query PostgreSQL without looking up table and column names whenever they switch databases.
+
+### Last Verified
+
+2026-12-12
