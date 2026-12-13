@@ -16,7 +16,7 @@ Entries follow the [resource template](../../templates/resource-template.md). Na
 
 ### Description
 
-Chroma stores documents alongside embeddings, the numerical representations that let an app search for related content. You can run the Apache-2.0 database yourself or use Chroma Cloud, which offers starter credits and then charges for usage.
+Chroma is an open-source database that helps an app find relevant information in documents. It stores text with embeddings, which are lists of numbers representing the text's meaning, so an app can search for related content even when the wording differs. You can run the database yourself; Chroma Cloud is a separate hosted service that manages it for you.
 
 ### Key Features
 
