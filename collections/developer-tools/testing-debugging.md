@@ -56,7 +56,7 @@ pytest is a Python test framework. A test is a function, and a failure uses Pyth
 
 ### Best For
 
-Python developers who want a single test runner for unit tests and broader automated checks.
+Python developers who want to write simple checks that confirm their code works as expected. pytest runs those checks and points out what failed after a code change.
 
 ### Last Verified
 
