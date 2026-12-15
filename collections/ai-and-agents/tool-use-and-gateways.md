@@ -144,3 +144,30 @@ Developers on the OpenAI API who need the model to call their own functions safe
 ### Last Verified
 
 2026-12-07
+## Health Vietnam
+
+- Official Website: https://healthvietnam.com/en/ai-agent
+- Category: Tool Use and Gateways
+- Type: Remote MCP server and agent skills pack
+- Pricing: Free
+- License: CC-BY-4.0 for the reference directory, 5 SKILL.md agent skills, and OpenAPI definitions; hosted MCP/API endpoints are free to call
+- Platforms: Web, Claude Code, Cursor, VS Code, Windsurf, Antigravity
+- Documentation: https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp
+
+### Description
+
+Health Vietnam provides a public zero-auth Streamable HTTP Remote MCP server and OpenAPI 3.1 REST API that give AI agents read-only access to an 8-language evidence-based medical reference directory and 37 stateless clinical calculators. The repository also packages five installable `SKILL.md` agent skills for medical Q&A, lab-result interpretation, WHO Asia-Pacific nutrition planning, family wellness, and multilingual health navigation.
+
+### Key Features
+
+- Zero-auth Streamable HTTP Remote MCP endpoint (`https://healthvietnam.com/mcp`) with 5 read-only clinical and knowledge-graph tools
+- 37 stateless clinical calculators via MCP/API and 41 browser-private calculators on the web
+- Five installable `SKILL.md` skills and 15-language reference directories (8 live web editions plus 7 gateway locales)
+
+### Best For
+
+Developers and AI assistant users connecting agents to free, structured multilingual health guides and non-diagnostic clinical reference calculators.
+
+### Last Verified
+
+2026-12-15
