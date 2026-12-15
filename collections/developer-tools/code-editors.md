@@ -39,8 +39,8 @@ Developers who want one editor that covers many languages without assembling the
 - Category: Code Editors and IDEs
 - Type: Terminal application
 - Pricing: Free
-- License: Apache-2.0, with older Vim-licensed portions remaining under the Vim license
-- Platforms: Windows, macOS, Linux
+- License: Apache-2.0, except for code copied from Vim and other Vim-licensed contributions, which stay under the Vim license
+- Platforms: Windows, macOS, Linux, FreeBSD, OpenBSD
 - Documentation: https://neovim.io/doc/user/
 
 ### Description
@@ -60,7 +60,7 @@ Developers who want a keyboard-driven editor and are willing to keep a small con
 
 ### Last Verified
 
-2026-12-03
+2026-12-15
 
 ## Vim
 
