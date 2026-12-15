@@ -114,7 +114,7 @@ lazygit is a terminal interface for staging lines, switching branches, and inspe
 
 ### Best For
 
-Developers who live in the terminal and want Git status and staging to be faster than typing each command.
+Developers who want a simpler way to use Git in the terminal. lazygit shows changed files and lets you stage, commit, and push with a keyboard-driven menu instead of remembering many commands.
 
 ### Last Verified
 
