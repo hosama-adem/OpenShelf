@@ -44,7 +44,7 @@ Developers building their first app that searches documents for context before g
 
 ### Description
 
-Qdrant is a vector database for similarity search. You can self-host the Apache-2.0 server or use Qdrant Cloud, which offers a free single-node tier and paid plans.
+Qdrant is a database that helps apps find items that are similar to each other, not just exact matches. For example, an AI app can store embeddings, which are number lists that capture meaning, then search for the closest ones to a question or image. You can run the open source server yourself, or use Qdrant Cloud if you want Qdrant to host it for you.
 
 ### Key Features
 
