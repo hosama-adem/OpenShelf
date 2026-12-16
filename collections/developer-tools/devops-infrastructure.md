@@ -161,6 +161,19 @@ Ansible configures machines using YAML playbooks, usually over SSH. The communit
 ### Key Features
 
 - Agentless configuration over SSH
+- YAML-based playbooks for task automation
+- Reusable roles and collections
+- Idempotent task execution
+- GPL-3.0-or-later license for the community package
+
+### Best For
+
+
+Developers and system administrators who need to configure servers or automate deployments without running permanent background agents on the managed machines.
+
+### Last Verified
+
+2026-12-16r SSH
 - Playbooks and roles for repeatable setup
 - A large collection of modules
 - Community package under GPL-3.0-or-later
