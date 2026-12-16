@@ -91,7 +91,31 @@ Developers operating, or learning to operate, applications that run as a set of 
 
 2026-12-03
 
-## Helm
+--- a/collections/developer-tools/devops-infrastructure.md
++++ b/collections/developer-tools/devops-infrastructure.md
+@@
+-Description:
+-Helm is a package manager for Kubernetes.
++Description:
++Helm is a package manager for Kubernetes that helps you define, install, and upgrade even the most complex Kubernetes application.
+@@
+-Key Features:
+-- Chart packaging
+-- Templating
+-- Dependency management
+-- Release management
+-- Rollback
++Key Features:
++- Helm charts
++- Templating
++- Dependency management
++- Release management
++- Rollback
++- Versioning
++- Repository management
+@@
+-Last Verified: 2023-01-01
++Last Verified: 2026-12-16
 
 - Official Website: https://helm.sh/
 - Category: DevOps and Infrastructure
