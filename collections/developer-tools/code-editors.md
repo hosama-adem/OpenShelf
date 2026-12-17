@@ -172,7 +172,7 @@ Zed is a collaborative code editor built for responsive editing and a built-in a
 
 ### Best For
 
-Developers who want a graphical editor with collaboration built in, and who will read the service terms before signing in.
+Beginners and developers who want a fast desktop editor with language support and real-time collaboration built in. It works as a standalone editor out of the box, with optional sign-in for cloud assistant and multiplayer features.
 
 ### Last Verified
 
