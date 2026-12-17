@@ -144,3 +144,31 @@ Developers and learners who need a central place to discover models and read eac
 ### Last Verified
 
 2026-12-07
+## Magic Hour
+
+- Official Website: https://magichour.ai/
+- Category: Model and API Providers
+- Type: Hosted service
+- Pricing: Freemium
+- License: Proprietary hosted service; official SDKs and MCP server are MIT/Apache-2.0
+- Platforms: Web
+- Documentation: https://docs.magichour.ai/
+
+### Description
+
+Magic Hour is a browser-based AI video, image, and audio creation platform with a hosted REST API, official SDKs, and a remote MCP server for developers. Applications send media or prompts to endpoints such as image-to-video, text-to-video, lip sync, and voice generation and receive rendered outputs back. It is a proprietary cloud service with usage-based credits, alongside open-source client SDKs and integrations.
+
+### Key Features
+
+- Hosted APIs for video, image, and audio generation and editing workflows
+- Official Node.js, Python, Go, and Rust SDKs plus a Streamable HTTP MCP server
+- Shared prepaid credit balance across the web app and API, with free signup credits
+- Interactive browser studio for testing workflows before integrating via API
+
+### Best For
+
+Developers and creators who want one hosted API and browser workspace for AI video, image, and voice generation without managing GPU infrastructure.
+
+### Last Verified
+
+2026-12-17
