@@ -16,7 +16,7 @@ Entries follow the [resource template](../../templates/resource-template.md). Na
 
 ### Description
 
-Promptfoo lets you run the same test questions against different prompts or AI models and compare their answers. You can define checks for the answers and run the tests from your computer or in CI. The command-line project is open source under the MIT license; hosted services are separate.
+Promptfoo lets you run the same test questions against different prompts or AI models and compare their answers. You can define checks for the answers and run the tests from your computer or in CI. The command-line project is open source under the MIT license. Hosted services are separate.
 
 ### Key Features
 
