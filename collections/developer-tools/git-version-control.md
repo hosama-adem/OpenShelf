@@ -143,7 +143,7 @@ Sourcetree is Atlassian's free graphical client for Git repositories. It shows h
 
 ### Best For
 
-Developers on Windows or macOS who want a free graphical Git client and do not need the client itself to be open source.
+People on Windows or macOS who want to see branches, history, and changes in a visual app, and stage and commit with clicks instead of typing Git commands. It is free to download, but the app itself is not open source.
 
 ### Last Verified
 
