@@ -72,7 +72,7 @@ Developers building apps that must answer questions from private documents or da
 
 ### Description
 
-CrewAI is a framework for defining multiple agents that work together on a task. The open-source framework is MIT-licensed. CrewAI's enterprise cloud is a separate paid product.
+CrewAI is a Python framework for building workflows where AI agents have different roles and work together on a task. You define the agents and their tasks in code, then run the workflow in your application. The open-source framework uses the MIT license; CrewAI's enterprise platform is a separate product.
 
 ### Key Features
 
