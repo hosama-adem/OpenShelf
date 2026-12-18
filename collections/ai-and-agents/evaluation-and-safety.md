@@ -16,7 +16,7 @@ Entries follow the [resource template](../../templates/resource-template.md). Na
 
 ### Description
 
-Promptfoo helps teams test prompts and model outputs with repeatable evaluations. The open-source project is MIT-licensed. Paid cloud features may exist separately.
+Promptfoo lets you run the same test questions against different prompts or AI models and compare their answers. You can define checks for the answers and run the tests from your computer or in CI. The command-line project is open source under the MIT license; hosted services are separate.
 
 ### Key Features
 
