@@ -172,7 +172,7 @@ Hoppscotch is an API workspace you can use as a hosted app or run on your own in
 
 ### Best For
 
-Developers who want a web API client, including teams that need the community package on their own network.
+Anyone who wants to try out and test APIs right from a web browser, with no app to install: you fill in a request, send it, and read the response. Teams that need to keep it on their own network can run the free Community Edition on their own servers.
 
 ### Last Verified
 
