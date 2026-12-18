@@ -114,7 +114,7 @@ Alacritty is a terminal emulator focused on speed and a small feature set. It do
 
 ### Best For
 
-Developers who want a fast terminal and already handle tabs or splits somewhere else.
+People who want a fast terminal window for running their shell on Windows, macOS, or Linux. If you need tabs or split panes, pair Alacritty with a tool such as tmux.
 
 ### Last Verified
 
