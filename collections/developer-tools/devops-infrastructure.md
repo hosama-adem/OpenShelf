@@ -125,10 +125,10 @@ Developers who deploy the same Kubernetes application to more than one environme
 - Official Website: https://www.ansible.com/
 - Category: DevOps and Infrastructure
 - Type: Command-line tool
-- Pricing: Free
+- Pricing: Free for the community package (Red Hat Ansible Automation Platform is a separate paid subscription)
 - License: GPL-3.0-or-later for the community package
-- Platforms: Linux and macOS as control nodes; managed machines vary by module
-- Documentation: https://docs.ansible.com/
+- Platforms: Linux and macOS as control nodes (Windows only through WSL, not natively); managed machines vary by module
+- Documentation: https://docs.ansible.com/projects/ansible/latest/
 
 ### Description
 
@@ -147,7 +147,7 @@ Developers who need to configure servers or developer machines from a repository
 
 ### Last Verified
 
-2026-12-03
+2026-12-17
 
 ## Terraform
 
