@@ -114,7 +114,7 @@ Prettier reformats source so a project has one mechanical style. It supports Jav
 
 ### Best For
 
-JavaScript and TypeScript teams that want formatting to be automatic and uninteresting in code review.
+People who want their code formatted consistently without adjusting spacing and line breaks by hand. Run Prettier from an editor or before committing so teammates can focus on the code changes.
 
 ### Last Verified
 
