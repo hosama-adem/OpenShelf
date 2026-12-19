@@ -143,7 +143,7 @@ Helix is a modal editor that includes Tree-sitter highlighting and language-serv
 
 ### Best For
 
-Developers who like modal editing and want language-aware features without building a plugin stack first.
+People who want to edit code from a terminal using keyboard commands. Helix includes syntax highlighting and language-server support, so you can start without choosing plugins first.
 
 ### Last Verified
 
