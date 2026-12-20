@@ -64,22 +64,23 @@ macOS and Linux developers who want a fast native terminal and are comfortable r
 
 ## WezTerm
 
-- Official Website: https://wezfurlong.org/wezterm/
+- Official Website: https://wezterm.org/
 - Category: Terminals and Shells
 - Type: Desktop application
 - Pricing: Free
 - License: MIT
-- Platforms: Windows, macOS, Linux
-- Documentation: https://wezfurlong.org/wezterm/
+- Platforms: Windows, macOS, Linux, FreeBSD, NetBSD
+- Documentation: https://wezterm.org/
 
 ### Description
 
-WezTerm is a GPU-accelerated terminal emulator with tabs, panes, and configuration written in Lua. It runs on Windows, macOS, and Linux under the MIT license. Fonts bundled with the application, such as those under the SIL Open Font License, are licensed separately from the program. The documentation site is also the project home page.
+WezTerm is a GPU-accelerated terminal emulator with tabs, panes, and configuration written in Lua 5.4. It runs on Windows, macOS, and Linux under the MIT license. Fonts bundled with the application, such as those under the SIL Open Font License, are licensed separately from the program. The documentation site is also the project home page.
 
 ### Key Features
 
 - Multiplexing with tabs and panes inside the terminal
-- Lua configuration
+- Flexible configuration using Lua 5.4.
+- GPU-accelerated rendering with OpenGL and WebGPU support.
 - Cross-platform builds, including Windows
 - MIT-licensed application, with bundled fonts under their own licenses
 
@@ -89,7 +90,7 @@ Developers who want one terminal config they can carry across Windows, macOS, an
 
 ### Last Verified
 
-2026-12-03
+2026-12-20
 
 ## Alacritty
 
