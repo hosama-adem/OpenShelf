@@ -44,7 +44,7 @@ Developers who want ready-made building blocks for a model-powered app, instead 
 
 ### Description
 
-LlamaIndex helps developers connect language models to their own data. The open-source libraries are MIT-licensed. Cloud offerings are separate products with their own pricing.
+LlamaIndex is an open-source library that helps you connect large language models (LLMs) to your own data, such as documents, databases, or APIs. It gives you tools to load, index, and search that information so your AI apps and agents can give answers grounded in your private data instead of relying only on what the model already knows. The open-source libraries are MIT-licensed, while optional cloud offerings are separate products with their own pricing.
 
 ### Key Features
 
