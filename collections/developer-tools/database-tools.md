@@ -85,7 +85,7 @@ pgAdmin is the administration tool most often paired with PostgreSQL. It is used
 
 ### Best For
 
-Developers and database administrators who work in PostgreSQL and want the tool maintained alongside that community.
+Developers and database administrators who want a graphical interface to browse PostgreSQL objects, manage roles, and run SQL queries without working solely in a terminal. It fits teams or individuals who need the official desktop or browser-based tool for local and server databases.
 
 ### Last Verified
 
