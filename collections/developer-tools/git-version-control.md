@@ -56,7 +56,7 @@ GitHub CLI, the `gh` command, works with GitHub pull requests, issues, and relea
 
 ### Best For
 
-Developers who already use GitHub and want pull requests in the same place as their Git commands.
+If you already use GitHub in a browser, try `gh pr list` in your project folder to see open pull requests right in the terminal. Keep using `git` to create branches and commit changes.
 
 ### Last Verified
 
