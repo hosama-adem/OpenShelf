@@ -97,28 +97,28 @@ JavaScript and TypeScript developers writing unit or component tests in Node.js.
 - Category: Testing and Debugging
 - Type: Library
 - Pricing: Freemium
-- License: MIT for the test runner; Cypress Cloud is a separate paid service
+- License: MIT for the test runner; Cypress Cloud has separate terms
 - Platforms: Windows, macOS, Linux
 - Documentation: https://docs.cypress.io/
 
 ### Description
 
-Cypress runs end-to-end and component tests in a browser and records each command so you can inspect a failure. The open-source test runner is MIT-licensed. Cypress Cloud stores recordings and related team reports as a paid service. That cloud product is not included in the MIT license of the test runner.
+Cypress runs end-to-end and component tests in a browser. In open mode, you can hover over a command in the log to see what the page looked like at that step. To share recorded runs with your team, you can use Cypress Cloud, which offers a free Starter plan and paid plans.
 
 ### Key Features
 
 - Browser tests with a command log you can step through
 - Component and end-to-end tests in the open-source runner
-- Runs locally and in CI without the paid cloud
+- Runs locally and in CI without Cypress Cloud
 - Optional Cypress Cloud for stored recordings and team features
 
 ### Best For
 
-Web developers who want browser tests with a visual command log, and who can decide later whether the paid cloud is useful.
+Web developers who want to inspect a failed test step by step and see how each action changed the page.
 
 ### Last Verified
 
-2026-12-03
+2026-12-21
 
 ## Chrome DevTools
 
