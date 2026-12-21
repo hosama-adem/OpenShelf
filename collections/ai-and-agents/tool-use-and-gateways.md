@@ -72,7 +72,7 @@ Teams that want a visual builder for LLM apps without starting from a blank repo
 
 ### Description
 
-n8n is a workflow automation tool that can connect AI steps with APIs, databases, and chat tools. It is popular for glue work around AI features. Read the license for the exact edition you install, because n8n licensing has conditions beyond a simple MIT label.
+n8n is a visual workflow automation tool that connects apps, APIs, databases, and AI models into step-by-step automations without requiring you to write custom integration code for every link. You build flows on a visual canvas to trigger actions, transform data, and pass outputs between services, with the option to drop into custom code or HTTP requests when needed. You can self-host n8n under its fair-code Sustainable Use License—which allows free internal and non-commercial use but places restrictions on commercial redistribution—or pay separately for the hosted n8n Cloud service under its own subscription terms.
 
 ### Key Features
 
