@@ -16,14 +16,14 @@ Entries follow the [resource template](../../templates/resource-template.md). Na
 
 ### Description
 
-curl transfers data for a URL from the command line. Developers use it to call an HTTP API, set headers, and show exactly what a server returned. It is already installed on a large number of systems. The project uses the curl license, a permissive license of its own, not a company free plan.
+curl sends and receives data from the command line. When you call an HTTP API, curl prints the response body by default. Add `-i` to see the status line and response headers too.
 
 ### Key Features
 
 - HTTP, HTTPS, and many other protocols from one command
 - Control of headers, methods, and request bodies
-- Useful in scripts and CI logs
-- Available by default on many developer machines
+- Save the response to a file with `--output`
+- Follow redirects with `--location`
 
 ### Best For
 
@@ -31,7 +31,7 @@ Developers who need to reproduce a request in a terminal, a script, or a bug rep
 
 ### Last Verified
 
-2026-12-03
+2026-12-21
 
 ## HTTPie
 
