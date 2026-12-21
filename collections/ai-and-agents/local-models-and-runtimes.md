@@ -144,3 +144,32 @@ Python developers who want to use or fine-tune a pretrained model inside their o
 ### Last Verified
 
 2026-12-07
+
+## Jan
+
+- Official Website: https://jan.ai/
+- Category: Local Models and Runtimes
+- Type: Desktop application
+- Pricing: Free
+- License: Apache-2.0 for the Jan software; each model keeps its own license
+- Platforms: Windows, macOS, Linux
+- Documentation: https://docs.jan.ai/
+
+### Description
+
+Jan is a free, open-source desktop application for downloading and running AI models locally on your own computer. It gives you a chat interface that works offline, and it can also connect to external model APIs if you provide your own API keys. Jan's software is licensed under Apache-2.0, while each downloaded model keeps its own license.
+
+### Key Features
+
+- Graphical chat interface for local AI models
+- Runs offline on your hardware or connects to external APIs with your own keys
+- Built-in OpenAI-compatible local API server
+- Supports Model Context Protocol (MCP) connections to external tools
+
+### Best For
+
+People on Windows, macOS, or Linux who want an open-source desktop app for running local models without paying for a subscription.
+
+### Last Verified
+
+2026-12-21
