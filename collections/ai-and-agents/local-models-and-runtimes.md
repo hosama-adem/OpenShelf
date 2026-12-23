@@ -44,7 +44,7 @@ People who want to try local models without building a serving stack from scratc
 
 ### Description
 
-LM Studio is a desktop app for downloading and chatting with local models through a graphical interface. The app is free to use under proprietary terms. Free to download is not the same as open source.
+LM Studio is a desktop app that lets you download AI models and chat with them on your own computer, using buttons and menus instead of terminal commands. Running a downloaded model locally means the conversation is processed on your computer instead of by a hosted chat service. The app is free to use, but it is proprietary software, so free to download does not mean open source.
 
 ### Key Features
 
