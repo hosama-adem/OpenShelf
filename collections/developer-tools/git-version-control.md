@@ -85,7 +85,7 @@ GitHub Desktop is a graphical client for cloning, committing, branching, and ope
 
 ### Best For
 
-Developers on Windows or macOS who want Git and GitHub pull requests without memorizing the command line first.
+People on Windows or macOS who want a visual Git app for reviewing changes, switching branches, and opening GitHub pull requests without using the command line. It is free and MIT-licensed, though Linux users will need another client.
 
 ### Last Verified
 
