@@ -172,7 +172,7 @@ tig is a text-mode interface for browsing Git history and diffs. It is useful wh
 
 ### Best For
 
-Developers who read a lot of history in a terminal and want a dedicated browser rather than a full Git client.
+People working in a terminal who want to scroll through past commits, inspect code changes, and see who edited each line using keyboard navigation instead of typing long `git log` commands. Works best if you already use Git in the terminal and want a focused history viewer rather than a full Git client.
 
 ### Last Verified
 
