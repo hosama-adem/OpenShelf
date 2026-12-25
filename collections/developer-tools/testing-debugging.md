@@ -85,7 +85,7 @@ Jest is a JavaScript test runner used for unit and component tests. It includes 
 
 ### Best For
 
-JavaScript and TypeScript developers writing unit or component tests in Node.js.
+People writing their first JavaScript or TypeScript test. For example, you can check that adding two $5 items to an empty cart gives a $10 subtotal, then rerun that check after changing the code.
 
 ### Last Verified
 
