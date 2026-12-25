@@ -100,7 +100,7 @@ People who want Google's chat product for everyday questions and drafting.
 
 ### Description
 
-Open WebUI is a self-hosted chat interface you can run yourself and point at local or remote models. The license is source-available with branding requirements. Read the license before removing branding or redistributing.
+Open WebUI is a self-hosted web chat interface that gives you a browser workspace similar to hosted AI chat apps. You run it on your own machine or server and connect it to local model runners like Ollama or compatible remote APIs, while managing users and chat history yourself. Its Open WebUI License is source-available with branding requirements, so check the license terms before removing branding or redistributing it.
 
 ### Key Features
 
