@@ -44,7 +44,7 @@ Teams that want simple, repeatable tests for prompts before shipping changes.
 
 ### Description
 
-DeepEval is a Python framework for evaluating LLM application outputs. The open-source library is Apache-2.0. Confident AI's hosted product is separate.
+DeepEval helps you check whether answers from an AI app are good enough. You write simple tests in Python, and DeepEval scores each answer so you can spot weak or wrong replies before users see them. The open-source library is Apache-2.0. Confident AI's hosted product is separate.
 
 ### Key Features
 
