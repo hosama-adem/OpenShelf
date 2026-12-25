@@ -128,7 +128,7 @@ Developers who want an open-source vector database with an optional managed clou
 
 ### Description
 
-FAISS is an MIT-licensed library that indexes vectors and finds the most similar ones. Your app handles document storage and uses the library to find the relevant vector IDs.
+FAISS is a free, open-source library that helps an app find similar pieces of text quickly. It works with vectors, which are lists of numbers that represent the meaning of a piece of text, so the app can find related content even when the exact words differ. FAISS is not a full database: your app still stores the documents itself, and FAISS only returns the IDs of the closest matches.
 
 ### Key Features
 
