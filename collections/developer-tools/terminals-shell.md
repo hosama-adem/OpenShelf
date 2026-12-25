@@ -207,3 +207,32 @@ macOS developers who want a graphical terminal with splits and do not need the s
 ### Last Verified
 
 2026-12-03
+
+## Termius
+
+- Official Website: https://termius.com/
+- Category: Terminals and Shells
+- Type: Desktop application
+- Pricing: Freemium
+- License: Proprietary
+- Platforms: Windows, macOS, Linux, iOS, Android
+- Documentation: https://docs.termius.com/
+
+### Description
+
+Termius is an SSH client for connecting to remote machines from a desktop or phone. You save your servers and keys in encrypted vaults, then open sessions in a terminal window. The Starter plan is free and covers SSH, SFTP, and port forwarding with a vault stored on your device. Syncing hosts across devices and sharing them with a team need a paid plan. The software is proprietary, not open source. It is not a general terminal emulator, because its focus is reaching remote shells.
+
+### Key Features
+
+- SSH, Mosh, Telnet, and SFTP connections from one app
+- Encrypted vaults for hosts, SSH keys, and saved commands
+- Port forwarding and snippets for repeated commands
+- Desktop and mobile apps, with sync between devices on paid plans
+
+### Best For
+
+Developers and sysadmins who manage several remote servers and want the same saved hosts on their laptop and phone. For example, you can check on a server from your phone using the same connection you saved on your desktop.
+
+### Last Verified
+
+2026-12-25
