@@ -118,13 +118,13 @@ Non-developers and teams who want AI steps inside ordinary app automations.
 2026-12-07
 ## OpenAI Function Calling
 
-- Official Website: https://platform.openai.com/docs/guides/function-calling
+- Official Website: https://developers.openai.com/api/docs/guides/function-calling
 - Category: Tool Use and Gateways
 - Type: Hosted service
 - Pricing: Paid
 - License: Not applicable
 - Platforms: Web
-- Documentation: https://platform.openai.com/docs/guides/function-calling
+- Documentation: https://developers.openai.com/api/docs/guides/function-calling
 
 ### Description
 
@@ -143,4 +143,4 @@ Developers on the OpenAI API who need the model to call their own functions safe
 
 ### Last Verified
 
-2026-12-07
+2026-12-26
