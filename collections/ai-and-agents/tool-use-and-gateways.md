@@ -27,7 +27,7 @@ LiteLLM lets an application talk to many AI model providers through one shared i
 
 ### Best For
 
-Developers who need one code path for several model vendors.
+Developers who want to call different AI model providers through one shared interface, so they can switch providers without rewriting their application code for each one.
 
 ### Last Verified
 
