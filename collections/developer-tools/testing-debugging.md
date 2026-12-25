@@ -176,7 +176,7 @@ Developers debugging a protocol or an API at the packet level, on a network they
 
 ### Last Verified
 
-2026-12-03
+2026-12-26
 
 ## GDB
 
