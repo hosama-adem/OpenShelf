@@ -91,7 +91,31 @@ Developers operating, or learning to operate, applications that run as a set of 
 
 2026-12-03
 
-## Helm
+--- a/collections/developer-tools/devops-infrastructure.md
++++ b/collections/developer-tools/devops-infrastructure.md
+@@
+-Description:
+-Helm is a package manager for Kubernetes.
++Description:
++Helm is a package manager for Kubernetes that helps you define, install, and upgrade even the most complex Kubernetes application.
+@@
+-Key Features:
+-- Chart packaging
+-- Templating
+-- Dependency management
+-- Release management
+-- Rollback
++Key Features:
++- Helm charts
++- Templating
++- Dependency management
++- Release management
++- Rollback
++- Versioning
++- Repository management
+@@
+-Last Verified: 2023-01-01
++Last Verified: 2026-12-16
 
 - Official Website: https://helm.sh/
 - Category: DevOps and Infrastructure
@@ -137,6 +161,19 @@ Ansible configures machines using YAML playbooks, usually over SSH. The communit
 ### Key Features
 
 - Agentless configuration over SSH
+- YAML-based playbooks for task automation
+- Reusable roles and collections
+- Idempotent task execution
+- GPL-3.0-or-later license for the community package
+
+### Best For
+
+
+Developers and system administrators who need to configure servers or automate deployments without running permanent background agents on the managed machines.
+
+### Last Verified
+
+2026-12-16r SSH
 - Playbooks and roles for repeatable setup
 - A large collection of modules
 - Community package under GPL-3.0-or-later
