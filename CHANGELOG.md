@@ -12,6 +12,7 @@ Version numbers, once this project is tagged, follow [Semantic Versioning](https
 - Initial repository structure and contributor documentation.
 - Developer Tools collection, with a small reviewed starter set in each category.
 - AI and AI Agents collection, with beginner-friendly categories and a small starter set in each category.
+- Security Tools collection, with three categories and five starter entries.
 - Issue forms for tool suggestions, broken links, and incorrect information.
 - Maintainer review checklist and CODEOWNERS for `@hosama-adem`.
 - Resource validation script and a GitHub Actions workflow that runs it.

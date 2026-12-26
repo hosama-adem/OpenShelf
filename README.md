@@ -19,7 +19,7 @@
 
 OpenShelf is a community library of useful tools and learning resources. People suggest entries, maintainers review them, and the pages stay in Markdown so anyone can read them or fix them.
 
-This is the parent project. The current collections are **Developer Tools** and **AI and AI Agents**. More subjects can be added later as new folders when someone is ready to review them.
+This is the parent project. The current collections are **Developer Tools**, **AI and AI Agents**, and **Security Tools**. More subjects can be added later as new folders when someone is ready to review them.
 
 Quality matters more than the length of the list.
 
@@ -46,6 +46,7 @@ A free plan is not an open-source license. For AI tools, a tool license is also 
 | --- | --- |
 | [Developer Tools](collections/developer-tools/README.md) | Editors, APIs, databases, Git, terminals, testing, DevOps, and everyday utilities |
 | [AI and AI Agents](collections/ai-and-agents/README.md) | Model APIs, local runtimes, chat apps, agents, retrieval, gateways, evaluation, and tracing |
+| [Security Tools](collections/security-tools/README.md) | Code checks, dependency scanning, and secrets detection for your own projects |
 
 ## Developer Tools
 
@@ -72,6 +73,14 @@ A free plan is not an open-source license. For AI tools, a tool license is also 
 | Tool Use and Gateways | Connect models and outside tools | [tool-use-and-gateways.md](collections/ai-and-agents/tool-use-and-gateways.md) |
 | Evaluation and Safety | Test prompts and reduce bad answers | [evaluation-and-safety.md](collections/ai-and-agents/evaluation-and-safety.md) |
 | Debugging and Tracing | See what an AI app did | [debugging-and-tracing.md](collections/ai-and-agents/debugging-and-tracing.md) |
+
+## Security Tools
+
+| Category | What it means | Open |
+| --- | --- | --- |
+| Static Analysis and Security Linters | Check source code for risky patterns | [static-analysis.md](collections/security-tools/static-analysis.md) |
+| Dependency and Supply-Chain Scanning | Find known vulnerabilities in packages | [dependency-scanning.md](collections/security-tools/dependency-scanning.md) |
+| Secrets Detection | Find passwords and keys left in code | [secrets-detection.md](collections/security-tools/secrets-detection.md) |
 
 ## How to explore
 

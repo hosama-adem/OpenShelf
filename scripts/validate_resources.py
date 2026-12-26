@@ -39,6 +39,9 @@ EXPECTED_CATEGORY = {
     "collections/ai-and-agents/tool-use-and-gateways.md": "Tool Use and Gateways",
     "collections/ai-and-agents/evaluation-and-safety.md": "Evaluation and Safety",
     "collections/ai-and-agents/debugging-and-tracing.md": "Debugging and Tracing",
+    "collections/security-tools/static-analysis.md": "Static Analysis and Security Linters",
+    "collections/security-tools/dependency-scanning.md": "Dependency and Supply-Chain Scanning",
+    "collections/security-tools/secrets-detection.md": "Secrets Detection",
 }
 
 REQUIRED_FIELDS = (
