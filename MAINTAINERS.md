@@ -43,9 +43,9 @@ A maintainer asks these questions before merging. The same list is in the pull r
 
 1. **Authenticity.** The tool is a real project, and the entry is not an advertisement.
 2. **Official website.** The link is the publisher's site or the project's own repository, not a reseller, mirror, or affiliate link.
-3. **Relevance.** It fits Developer Tools and the category file it was added to. A useful tool in the wrong file still needs a change.
+3. **Relevance.** It fits one of the existing collections (Developer Tools or AI and AI Agents) and the category file it was added to. A useful tool in the wrong file still needs a change.
 4. **Description.** The text is original, specific, and understandable to someone who does not know the tool. Marketing paste is rewritten or declined.
-5. **Category.** The category field matches the file. See [the collection index](collections/developer-tools/README.md).
+5. **Category.** The category field matches the file. See the collection indexes: [Developer Tools](collections/developer-tools/README.md) and [AI and AI Agents](collections/ai-and-agents/README.md).
 6. **Pricing.** Free, Freemium, or Paid matches how a person can obtain the tool. A free tier is described as Freemium or Free, not as open source.
 7. **License.** The license is the one the publisher uses for the software being described. Proprietary, source-available, and open-source licenses are not mixed together. "Not applicable" is only for a hosted service that is not downloaded software.
 8. **Duplicates.** The tool is not already listed under another name or URL.
@@ -60,7 +60,7 @@ While only the project owner is appointed, that person reviews and merges work a
 
 - Small corrections, such as a fixed link or a clearer sentence, can be merged by one maintainer after the checklist passes.
 - A new tool needs one maintainer review. If the owner and the core maintainer disagree, they talk in the pull request. The owner decides and writes down why.
-- A new category inside Developer Tools, or a new collection, needs the owner to agree that someone will keep it reviewed. When a second maintainer exists, both should agree. Do not add an empty folder "for later."
+- A new category inside either existing collection (Developer Tools or AI and AI Agents), or a new collection, needs the owner to agree that someone will keep it reviewed. When a second maintainer exists, both should agree. Do not add an empty folder "for later."
 - Removing a tool is a normal edit when the project is abandoned, the link is unsafe, or the entry cannot be made accurate. Say why in the pull request.
 
 ## Appointing a maintainer
