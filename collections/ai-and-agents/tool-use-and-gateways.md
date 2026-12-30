@@ -100,7 +100,7 @@ Builders who need to connect AI steps to other apps through automation workflows
 
 ### Description
 
-With Zapier, you can connect the apps you already use so that something happing in once can set off a task in another. For example, when someone fills in a form on your website, Zapier can add their answers to a spreadsheet and send you an email.You can also add AI steps ,such as summarizing a long message before it is passed on. There is a free plan with limits, but Zapier is a commercial product, not open source.
+With Zapier, you can connect the apps you already use so that something happening in one can set off a task in another. For example, when someone fills in a form on your website, Zapier can add their answers to a spreadsheet and send you an email. You can also add AI steps, such as summarizing a long message before it is passed on. There is a free plan with limits, but Zapier is a commercial product, not open source.
 
 ### Key Features
 
