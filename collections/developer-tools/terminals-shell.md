@@ -56,7 +56,7 @@ Ghostty is a terminal emulator that uses native platform widgets and GPU renderi
 
 ### Best For
 
-macOS and Linux developers who want a fast native terminal and are comfortable reading the docs for configuration.
+People doing daily terminal work on macOS or Linux who want a fast, native window with their existing shell running inside it. For example, you can open Ghostty each morning and keep using bash or zsh as usual, with tabs and splits when you need more than one view.
 
 ### Last Verified
 
