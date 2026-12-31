@@ -56,7 +56,7 @@ Beekeeper Studio is a SQL client built around a simple editor, a results grid, a
 
 ### Best For
 
-Developers who want a focused SQL client and are fine using the community feature set, or paying for the rest.
+Built for developers who want to write SQL queries, explore results in a clean grid, and manage database tables without the overhead of a complex admin interface. The free Community Edition provides essential SQL browsing capabilities, while paid editions offer advanced tools and enhanced workflows for teams.
 
 ### Last Verified
 
