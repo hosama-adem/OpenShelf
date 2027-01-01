@@ -56,7 +56,7 @@ Bandit checks Python code for common security mistakes, such as a password writt
 
 ### Best For
 
-Python developers who want a quick first security check on their own project, for example before a release. `bandit -r your_project` scans a whole folder.
+Python developers who want a first security check on a project they own or have permission to scan, for example before a release. Bandit lists each finding with the line of code involved, so you can read it before you change anything.
 
 ### Last Verified
 
