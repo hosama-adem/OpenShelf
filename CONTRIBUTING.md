@@ -34,6 +34,7 @@ Current collections:
 
 - [Developer Tools](collections/developer-tools/README.md)
 - [AI and AI Agents](collections/ai-and-agents/README.md)
+- [Security Tools](collections/security-tools/README.md)
 
 For AI suggestions, remember that a tool license is not the same as a model license.
 
@@ -46,6 +47,7 @@ Use an issue when you do not want to edit Markdown, or when you are unsure the t
 | [Suggest a tool](https://github.com/hosama-adem/OpenShelf/issues/new?template=suggest-tool.yml) | A tool that should be added |
 | [Report a broken link](https://github.com/hosama-adem/OpenShelf/issues/new?template=report-broken-link.yml) | A website or docs link that fails |
 | [Report incorrect information](https://github.com/hosama-adem/OpenShelf/issues/new?template=report-incorrect-information.yml) | A wrong license, price, platform, or description |
+| [Documentation](https://github.com/hosama-adem/OpenShelf/issues/new?template=documentation.yml) | A missing, unclear, or incorrect OpenShelf page |
 
 On GitHub, open **Issues**, choose **New issue**, and pick the form. Fields marked required need an answer. If you do not know the license, say so. A maintainer will check it. Guessing "open source" because the tool is free causes extra work for everyone.
 
@@ -95,7 +97,7 @@ Use one branch per tool, or one branch for a single correction.
 
 **4. Edit the category file**
 
-Open the matching file under `collections/developer-tools/` or `collections/ai-and-agents/`. Add the entry in the same shape as the neighbors. The template explains every field:
+Open the matching file under `collections/developer-tools/`, `collections/ai-and-agents/`, or `collections/security-tools/`. Add the entry in the same shape as the neighbors. The template explains every field:
 
 [templates/resource-template.md](templates/resource-template.md)
 
