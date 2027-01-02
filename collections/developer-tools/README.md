@@ -2,7 +2,7 @@
 
 Tools developers use to write, test, ship, and operate software.
 
-OpenShelf is the parent project. Developer Tools is one collection. [AI and AI Agents](../ai-and-agents/README.md) is another. Future subjects can be added the same way after maintainers agree to review them.
+OpenShelf is the parent project. Developer Tools is one collection. [AI and AI Agents](../ai-and-agents/README.md) and [Security Tools](../security-tools/README.md) are two more. Future subjects can be added the same way after maintainers agree to review them.
 
 Each category file uses the [resource template](../../templates/resource-template.md). Product names are trademarks of their owners. A listing is not an endorsement, and OpenShelf does not own the tools.
 
