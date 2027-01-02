@@ -32,6 +32,7 @@ Anyone who wants a ready-made chat product without running a model themselves.
 ### Last Verified
 
 2026-12-07
+
 ## Claude
 
 - Official Website: https://claude.ai/
@@ -60,6 +61,7 @@ People who want to chat with Claude without building an API integration.
 ### Last Verified
 
 2026-12-07
+
 ## Google Gemini
 
 - Official Website: https://gemini.google.com/
@@ -88,6 +90,7 @@ People who want Google's chat product for everyday questions and drafting.
 ### Last Verified
 
 2026-12-07
+
 ## Open WebUI
 
 - Official Website: https://openwebui.com/
@@ -116,6 +119,7 @@ People who want a ChatGPT-style interface on their own machine or server.
 ### Last Verified
 
 2026-12-07
+
 ## LibreChat
 
 - Official Website: https://www.librechat.ai/

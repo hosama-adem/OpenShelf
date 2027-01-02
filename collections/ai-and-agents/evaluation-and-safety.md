@@ -32,6 +32,7 @@ Teams that want simple, repeatable tests for prompts before shipping changes.
 ### Last Verified
 
 2026-12-07
+
 ## DeepEval
 
 - Official Website: https://docs.confident-ai.com/
@@ -60,6 +61,7 @@ Python teams that want evaluation checks beside their application tests.
 ### Last Verified
 
 2026-12-07
+
 ## Guardrails AI
 
 - Official Website: https://www.guardrailsai.com/
@@ -88,6 +90,7 @@ Developers who need checks on model output format and basic policy rules.
 ### Last Verified
 
 2026-12-07
+
 ## NeMo Guardrails
 
 - Official Website: https://github.com/NVIDIA-NeMo/Guardrails
@@ -116,6 +119,7 @@ Teams that need explicit control flows and safety rails around model conversatio
 ### Last Verified
 
 2026-12-07
+
 ## OpenAI Evals
 
 - Official Website: https://github.com/openai/evals

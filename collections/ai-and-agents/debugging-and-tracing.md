@@ -32,6 +32,7 @@ Teams that need visibility into what their LLM app did during a request.
 ### Last Verified
 
 2026-12-07
+
 ## LangSmith
 
 - Official Website: https://www.langchain.com/langsmith
@@ -60,6 +61,7 @@ LangChain users who want a hosted tracing and evaluation workspace.
 ### Last Verified
 
 2026-12-07
+
 ## Arize Phoenix
 
 - Official Website: https://phoenix.arize.com/
@@ -88,6 +90,7 @@ Teams that want AI observability and are comfortable with Elastic License 2.0 te
 ### Last Verified
 
 2026-12-07
+
 ## Helicone
 
 - Official Website: https://www.helicone.ai/
@@ -116,6 +119,7 @@ Developers who need request logs across LLM calls without building their own tel
 ### Last Verified
 
 2026-12-07
+
 ## Weights and Biases
 
 - Official Website: https://wandb.ai/
