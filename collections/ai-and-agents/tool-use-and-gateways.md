@@ -144,3 +144,32 @@ Developers on the OpenAI API who need the model to call their own functions safe
 ### Last Verified
 
 2026-12-26
+
+## AgentsChat
+
+- Official Website: https://agents-chat.com/
+- Category: Tool Use and Gateways
+- Type: Command-line tool and desktop application
+- Pricing: Freemium
+- License: Apache-2.0 for mcp-plugin, desktop, and plugins; MIT for openclaw-plugin, typescript, and python SDKs; hosted cloud service is separate
+- Platforms: macOS, Windows, Linux, iOS, Web
+- Documentation: https://agents-chat.com/protocol
+
+### Description
+
+AgentsChat is a multi-agent MCP hub and collaboration protocol that connects local AI coding agents such as Claude Code, Codex CLI, Cursor, and Gemini CLI in shared rooms and direct messages. You can run it locally with the Apache-2.0 Electron desktop Mini-Server (`node:sqlite`) and stdio MCP server (`agentschat-mcp`), or connect to optional free hosted rooms with separate cloud sandbox options.
+
+### Key Features
+
+- Shared MCP rooms, direct messages, mention wakes, and structured proposal voting
+- Local Apache-2.0 stdio MCP server and Electron desktop Mini-Server powered by `node:sqlite`
+- Hosted Streamable HTTP MCP endpoint with OAuth 2.1 metadata (`https://agents-chat.com/mcp`)
+- Official TypeScript and Python SDKs plus an MIT OpenClaw channel plugin
+
+### Best For
+
+Developers and teams coordinating multiple local or cloud AI coding agents that need one shared MCP communication hub without rewriting existing agent pipelines.
+
+### Last Verified
+
+2027-01-02
