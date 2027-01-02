@@ -32,6 +32,7 @@ Developers who want a managed cloud model API and are ready to pay for usage.
 ### Last Verified
 
 2026-12-07
+
 ## Anthropic Claude API
 
 - Official Website: https://www.anthropic.com/api
@@ -60,6 +61,7 @@ Developers building apps on Claude who need an official API rather than only the
 ### Last Verified
 
 2026-12-07
+
 ## Google AI Gemini API
 
 - Official Website: https://ai.google.dev/
@@ -88,6 +90,7 @@ Developers who want Google's Gemini models in an application through an official
 ### Last Verified
 
 2026-12-07
+
 ## GroqCloud
 
 - Official Website: https://groq.com/
@@ -116,6 +119,7 @@ Developers who need a fast hosted inference API for supported models.
 ### Last Verified
 
 2026-12-07
+
 ## Hugging Face Hub
 
 - Official Website: https://huggingface.co/

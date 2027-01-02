@@ -32,6 +32,7 @@ People who want to try local models without building a serving stack from scratc
 ### Last Verified
 
 2026-12-07
+
 ## LM Studio
 
 - Official Website: https://lmstudio.ai/
@@ -60,6 +61,7 @@ Beginners who want a visual app for local models instead of only using the termi
 ### Last Verified
 
 2026-12-07
+
 ## llama.cpp
 
 - Official Website: https://github.com/ggml-org/llama.cpp
@@ -88,6 +90,7 @@ Developers who want a lightweight local runtime and are comfortable with command
 ### Last Verified
 
 2026-12-07
+
 ## vLLM
 
 - Official Website: https://github.com/vllm-project/vllm
@@ -116,6 +119,7 @@ Teams that need to serve models on their own infrastructure rather than only cal
 ### Last Verified
 
 2026-12-07
+
 ## Hugging Face Transformers
 
 - Official Website: https://huggingface.co/docs/transformers

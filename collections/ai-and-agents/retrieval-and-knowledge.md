@@ -32,6 +32,7 @@ Developers building their first app that searches documents for context before g
 ### Last Verified
 
 2026-12-07
+
 ## Qdrant
 
 - Official Website: https://qdrant.tech/
@@ -60,6 +61,7 @@ Teams that want to search by similarity and narrow the results by metadata, with
 ### Last Verified
 
 2026-12-07
+
 ## Pinecone
 
 - Official Website: https://www.pinecone.io/
@@ -88,6 +90,7 @@ Teams that want a managed vector database and prefer not to operate the database
 ### Last Verified
 
 2026-12-07
+
 ## Weaviate
 
 - Official Website: https://weaviate.io/
@@ -116,6 +119,7 @@ Developers who want an open-source vector database with an optional managed clou
 ### Last Verified
 
 2026-12-07
+
 ## FAISS
 
 - Official Website: https://github.com/facebookresearch/faiss

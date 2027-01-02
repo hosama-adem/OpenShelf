@@ -32,6 +32,7 @@ Developers who want ready-made building blocks for a model-powered app, instead 
 ### Last Verified
 
 2026-12-07
+
 ## LlamaIndex
 
 - Official Website: https://www.llamaindex.ai/
@@ -60,6 +61,7 @@ Developers building apps that must answer questions from private documents or da
 ### Last Verified
 
 2026-12-07
+
 ## CrewAI
 
 - Official Website: https://www.crewai.com/
@@ -88,6 +90,7 @@ Developers who want to prototype multi-agent workflows without starting from a b
 ### Last Verified
 
 2026-12-07
+
 ## AG2
 
 - Official Website: https://ag2.ai/
@@ -116,6 +119,7 @@ Developers exploring multi-agent systems who want an Apache-2.0 framework.
 ### Last Verified
 
 2026-12-07
+
 ## Microsoft AutoGen
 
 - Official Website: https://microsoft.github.io/autogen/

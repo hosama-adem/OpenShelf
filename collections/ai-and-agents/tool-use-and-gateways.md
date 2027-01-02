@@ -32,6 +32,7 @@ Developers who want to call different AI model providers through one shared inte
 ### Last Verified
 
 2026-12-07
+
 ## Dify
 
 - Official Website: https://dify.ai/
@@ -60,6 +61,7 @@ Teams that want a visual builder for LLM apps without starting from a blank repo
 ### Last Verified
 
 2026-12-07
+
 ## n8n
 
 - Official Website: https://n8n.io/
@@ -88,6 +90,7 @@ Builders who need to connect AI steps to other apps through automation workflows
 ### Last Verified
 
 2026-12-07
+
 ## Zapier
 
 - Official Website: https://zapier.com/
@@ -116,6 +119,7 @@ Non-developers and teams who want AI steps inside ordinary app automations.
 ### Last Verified
 
 2026-12-07
+
 ## OpenAI Function Calling
 
 - Official Website: https://developers.openai.com/api/docs/guides/function-calling
