@@ -27,7 +27,7 @@ Git records changes to a project, branches that work, and shares it with other c
 
 ### Best For
 
-Every developer who needs version control. Graphical clients still call Git for the actual history.
+Solo developers can use Git to save a working version before trying a change and return to it if something breaks. Teams can work on separate branches and merge their changes when they’re ready.
 
 ### Last Verified
 
